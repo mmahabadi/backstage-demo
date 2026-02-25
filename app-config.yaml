@@ -68,6 +68,10 @@ auth:
     # See https://backstage.io/docs/auth/guest/provider
     guest:
       userEntityRef: user:default/mohsen
+    github:
+      development:
+        clientId: ${GITHUB_ID}
+        clientSecret: ${GITHUB_SECRET}
 
 scaffolder:
   # see https://backstage.io/docs/features/software-templates/configuration for software template options
